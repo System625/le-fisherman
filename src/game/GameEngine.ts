@@ -156,6 +156,9 @@ export class GameEngine {
     const h = this.app.screen.height;
     const isPortrait = h > w;
 
+    // Reserve space for logo above the frame
+    const logoReserve = Math.max(40, Math.floor(h * 0.07));
+
     // In portrait, use more of the width; in landscape, respect height
     const maxFromW = isPortrait ? w * 0.13  : w * 0.079;
     const maxFromH = isPortrait ? h * 0.085 : h * 0.118;
@@ -167,9 +170,11 @@ export class GameEngine {
 
     this.boardX = Math.floor((w - boardW) / 2);
 
-    // In portrait, push board slightly lower to leave room for logo; in landscape centre it
-    const vOffset = isPortrait ? Math.floor(h * 0.06) : -Math.floor(h * 0.03);
-    this.boardY = Math.floor((h - boardH) / 2) + vOffset;
+    // Centre board vertically in the available space, biased down to leave room for logo above
+    const framePad = Math.floor(this.cellSize * 0.35);
+    const minBoardY = logoReserve + framePad + 4;
+    const centeredY = Math.floor((h - boardH) / 2);
+    this.boardY = Math.max(minBoardY, centeredY);
   }
 
   private onResize(): void {
@@ -393,7 +398,7 @@ export class GameEngine {
 
     // Only draw if there's enough room above the frame
     const availableH = frameTop - 6;
-    if (availableH < totalTextH * 0.6) return; // not enough space — skip
+    if (availableH < totalTextH * 0.4) return; // not enough space — skip
 
     this.logoText = new PIXI.Text({
       text: 'LE FISHERMAN',

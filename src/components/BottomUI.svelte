@@ -354,19 +354,24 @@
   .win-section     { min-width: 100px; }
 
   @media (max-width: 500px) {
-    .ui-bar { padding: 0 6px; gap: 0; }
+    .ui-bar { padding: 0 6px; gap: 0; height: 70px; }
     .ui-section { padding: 0 8px; }
     .balance-section { display: none; }
-    .win-section { min-width: 80px; }
+    .win-section { min-width: 72px; }
     .bet-value { min-width: 40px; font-size: 14px; }
     .ui-value { font-size: 14px; }
-    .spin-btn { width: 58px; height: 58px; }
-    .extras-section { gap: 4px; padding: 0 6px; }
-    .icon-btn { width: 32px; height: 32px; font-size: 14px; }
+    .spin-btn { width: 54px; height: 54px; }
+    .extras-section { gap: 4px; padding: 0 4px; }
+    .icon-btn { width: 30px; height: 30px; font-size: 13px; }
+    .ui-label { font-size: 9px; }
   }
 
   @media (max-width: 380px) {
-    .extras-section { display: none; }
-    .spin-section { padding: 0 16px; }
+    .ui-bar { padding: 0 4px; }
+    .extras-section { gap: 2px; padding: 0 2px; }
+    .icon-btn { width: 26px; height: 26px; font-size: 12px; }
+    .spin-section { padding: 0 8px; }
+    .bet-controls { gap: 6px; }
+    .bet-btn { width: 24px; height: 24px; font-size: 15px; }
   }
 </style>

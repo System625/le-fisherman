@@ -295,7 +295,13 @@
   .canvas-wrap {
     position: absolute;
     inset: 0;
-    bottom: 80px; /* leave room for UI bar */
+    bottom: 80px; /* leave room for UI bar (desktop) */
+  }
+
+  @media (max-width: 500px) {
+    .canvas-wrap {
+      bottom: 70px;
+    }
   }
 
   /* Loading screen */

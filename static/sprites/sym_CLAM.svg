@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d0828"/><stop offset="100%" stop-color="#18040f"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0b0d8"/><stop offset="100%" stop-color="#c06090"/>
+    </linearGradient>
+    <linearGradient id="pearl" x1="0.3" y1="0.2" x2="0.8" y2="0.9">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="60%" stop-color="#e0e8f8"/><stop offset="100%" stop-color="#b0c8e0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="url(#bg)"/>
+  <rect x="3" y="3" width="66" height="28" rx="8" fill="rgba(255,255,255,0.06)"/>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="none" stroke="#ec4899" stroke-width="2"/>
+  <!-- Outer glow -->
+  <ellipse cx="36" cy="40" rx="26" ry="20" fill="#ec4899" opacity="0.1" filter="url(#glow)"/>
+  <!-- Bottom shell -->
+  <path d="M 10 42 C 10 58 62 58 62 42 C 62 38 36 36 36 36 C 36 36 10 38 10 42 Z" fill="url(#shell)"/>
+  <!-- Top shell (open) -->
+  <path d="M 10 42 C 10 26 62 26 62 42 C 62 38 36 36 36 36 C 36 36 10 38 10 42 Z" fill="#d880b0" opacity="0.8"/>
+  <!-- Shell ribs (bottom) -->
+  <path d="M 36 36 L 14 52" stroke="#b06080" stroke-width="1" opacity="0.5"/>
+  <path d="M 36 36 L 22 58" stroke="#b06080" stroke-width="1" opacity="0.5"/>
+  <path d="M 36 36 L 36 58" stroke="#b06080" stroke-width="1" opacity="0.5"/>
+  <path d="M 36 36 L 50 58" stroke="#b06080" stroke-width="1" opacity="0.5"/>
+  <path d="M 36 36 L 58 52" stroke="#b06080" stroke-width="1" opacity="0.5"/>
+  <!-- Shell ribs (top) -->
+  <path d="M 36 36 L 14 28" stroke="#e090c0" stroke-width="0.8" opacity="0.4"/>
+  <path d="M 36 36 L 22 20" stroke="#e090c0" stroke-width="0.8" opacity="0.4"/>
+  <path d="M 36 36 L 36 18" stroke="#e090c0" stroke-width="0.8" opacity="0.4"/>
+  <path d="M 36 36 L 50 20" stroke="#e090c0" stroke-width="0.8" opacity="0.4"/>
+  <path d="M 36 36 L 58 28" stroke="#e090c0" stroke-width="0.8" opacity="0.4"/>
+  <!-- Pearl -->
+  <circle cx="36" cy="40" r="9" fill="url(#pearl)"/>
+  <ellipse cx="33" cy="37" rx="3.5" ry="2.5" fill="rgba(255,255,255,0.5)"/>
+  <!-- WILD text -->
+  <text x="36" y="13" text-anchor="middle" font-family="Arial Black,sans-serif"
+    font-weight="900" font-size="11" fill="#ffd0ec" letter-spacing="2">WILD</text>
+</svg>

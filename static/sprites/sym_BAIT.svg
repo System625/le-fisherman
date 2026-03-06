@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a0a0a"/><stop offset="100%" stop-color="#180404"/>
+    </linearGradient>
+    <linearGradient id="worm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e06030"/><stop offset="100%" stop-color="#c04020"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="url(#bg)"/>
+  <rect x="3" y="3" width="66" height="28" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="none" stroke="#ef4444" stroke-width="1.5"/>
+  <!-- Hook (large J-shape) -->
+  <path d="M 42 10 L 42 50 C 42 60 32 65 26 58 C 22 53 24 46 30 46"
+    fill="none" stroke="#d0d0d0" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Hook barb -->
+  <path d="M 30 46 L 27 40" stroke="#d0d0d0" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Hook eye ring -->
+  <circle cx="42" cy="10" r="4" fill="none" stroke="#c0c0c0" stroke-width="2"/>
+  <!-- Worm body (S-curve segments) -->
+  <ellipse cx="30" cy="22" rx="6" ry="4.5" fill="url(#worm)" transform="rotate(-20,30,22)"/>
+  <ellipse cx="38" cy="28" rx="6" ry="4.5" fill="url(#worm)" transform="rotate(10,38,28)"/>
+  <ellipse cx="32" cy="35" rx="6" ry="4.5" fill="url(#worm)" transform="rotate(-15,32,35)"/>
+  <ellipse cx="40" cy="41" rx="6" ry="4.5" fill="url(#worm)" transform="rotate(5,40,41)"/>
+  <!-- Worm segments (rings) -->
+  <line x1="25" y1="22" x2="35" y2="22" stroke="#b03018" stroke-width="0.7" stroke-dasharray="3,2" transform="rotate(-20,30,22)"/>
+  <line x1="33" y1="28" x2="43" y2="28" stroke="#b03018" stroke-width="0.7" stroke-dasharray="3,2" transform="rotate(10,38,28)"/>
+  <!-- Worm head -->
+  <circle cx="28" cy="19" r="5" fill="#e87850"/>
+  <circle cx="26" cy="18" r="1.5" fill="#4a1000"/>
+  <circle cx="30" cy="18" r="1.5" fill="#4a1000"/>
+  <!-- Worm shine -->
+  <ellipse cx="28" cy="17" rx="2" ry="1" fill="rgba(255,255,255,0.25)"/>
+</svg>

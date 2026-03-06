@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c3550"/><stop offset="100%" stop-color="#091520"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8eeff"/><stop offset="100%" stop-color="#6090b8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="url(#bg)"/>
+  <rect x="3" y="3" width="66" height="28" rx="8" fill="rgba(255,255,255,0.06)"/>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="none" stroke="#3a6080" stroke-width="1.5"/>
+  <text x="7" y="16" font-family="serif" font-size="10" fill="#3a6080">♣</text>
+  <text x="65" y="63" font-family="serif" font-size="10" fill="#3a6080" text-anchor="end">♣</text>
+  <text x="36" y="41" text-anchor="middle" dominant-baseline="middle"
+    font-family="Arial Black,sans-serif" font-weight="900" font-size="34" fill="url(#txt)">J</text>
+</svg>

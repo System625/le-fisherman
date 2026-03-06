@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d1e00"/><stop offset="100%" stop-color="#1a0a00"/>
+    </linearGradient>
+    <linearGradient id="hat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a0622a"/><stop offset="100%" stop-color="#6b3a10"/>
+    </linearGradient>
+    <linearGradient id="brim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a4c18"/><stop offset="100%" stop-color="#4a2a08"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="url(#bg)"/>
+  <rect x="3" y="3" width="66" height="28" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="none" stroke="#c8860a" stroke-width="1.5"/>
+  <!-- Hat brim -->
+  <ellipse cx="36" cy="50" rx="26" ry="6" fill="url(#brim)"/>
+  <ellipse cx="36" cy="49" rx="26" ry="5" fill="#8b5a20"/>
+  <!-- Hat crown -->
+  <rect x="18" y="22" width="36" height="28" rx="4" fill="url(#hat)"/>
+  <!-- Crown top curve -->
+  <ellipse cx="36" cy="22" rx="18" ry="5" fill="#b07030"/>
+  <!-- Hat band (gold) -->
+  <rect x="18" y="40" width="36" height="7" fill="#c8860a"/>
+  <rect x="18" y="40" width="36" height="2" fill="#ffd060"/>
+  <!-- Hat shadow -->
+  <rect x="18" y="22" width="36" height="6" rx="4" fill="rgba(0,0,0,0.2)"/>
+  <!-- Hook ornament on band -->
+  <path d="M 52 44 C 56 44 58 47 56 50 C 54 53 50 52 50 49" fill="none" stroke="#e0e0e0" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="50" cy="49" r="1.5" fill="#e0e0e0"/>
+  <!-- Highlight on crown -->
+  <ellipse cx="30" cy="27" rx="7" ry="3" fill="rgba(255,255,255,0.12)" transform="rotate(-10,30,27)"/>
+</svg>

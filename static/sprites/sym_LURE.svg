@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3830"/><stop offset="100%" stop-color="#081810"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f0f8"/><stop offset="40%" stop-color="#80c0e0"/><stop offset="100%" stop-color="#2080b0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="url(#bg)"/>
+  <rect x="3" y="3" width="66" height="28" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <rect x="1" y="1" width="70" height="70" rx="10" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+  <!-- Fishing line -->
+  <line x1="36" y1="8" x2="36" y2="22" stroke="#aaaaaa" stroke-width="1" stroke-dasharray="2,2"/>
+  <!-- Lure body (elongated) -->
+  <ellipse cx="36" cy="38" rx="9" ry="20" fill="url(#body)" transform="rotate(-15,36,38)"/>
+  <!-- Body spots -->
+  <circle cx="33" cy="30" r="2.5" fill="#e05020" opacity="0.8"/>
+  <circle cx="38" cy="37" r="2" fill="#e05020" opacity="0.7"/>
+  <circle cx="34" cy="44" r="2" fill="#e05020" opacity="0.6"/>
+  <!-- Eye -->
+  <circle cx="31" cy="27" r="3" fill="white"/>
+  <circle cx="31" cy="27" r="1.5" fill="#222"/>
+  <circle cx="30" cy="26" r="0.7" fill="white"/>
+  <!-- Body highlight -->
+  <ellipse cx="33" cy="32" rx="3" ry="7" fill="rgba(255,255,255,0.3)" transform="rotate(-15,33,32)"/>
+  <!-- Hook -->
+  <path d="M 42 52 C 48 52 52 56 50 62 C 48 67 43 67 41 64" fill="none" stroke="#c0c0c0" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="38" y1="48" x2="42" y2="52" stroke="#c0c0c0" stroke-width="2"/>
+  <!-- Hook tip -->
+  <path d="M 41 64 L 45 61" stroke="#c0c0c0" stroke-width="2" stroke-linecap="round"/>
+  <!-- Treble suggestion (3 hooks) -->
+  <path d="M 50 62 C 55 60 56 65 52 65" fill="none" stroke="#a0a0a0" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
